@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Find Second Largest Number</title>
+</head>
+<body>
+
+<h1>Find Second Largest Number</h1>
+
+<p>Array: [12, 45, 7, 89, 23]</p>
+
+<button onclick="findSecondLargest()">Find Second Largest</button>
+
+<p id="result"></p>
+
+<script>
+function findSecondLargest() {
+    const arr = [12, 45, 7, 89, 23];
+    let max = -Infinity;
+    let secondMax = -Infinity;
+
+    for (let num of arr) {
+        if (num > max) {
+            secondMax = max;
+            max = num;
+        } else if (num > secondMax && num !== max) {
+            secondMax = num;
+        }
+    }
+
+    document.getElementById('result').innerText = "Second largest number is: " + secondMax;
+}
+</script>
+
+</body>
+</html>

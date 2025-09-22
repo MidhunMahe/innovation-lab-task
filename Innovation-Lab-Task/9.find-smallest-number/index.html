@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Find Smallest Number</title>
+</head>
+<body>
+
+<h1>Find Smallest Number in an Array</h1>
+
+<p>Array: [34, 7, 23, 32, 5, 62]</p>
+
+<button onclick="findSmallest()">Find Smallest</button>
+
+<p id="result"></p>
+
+<script>
+function findSmallest() {
+    const arr = [34, 7, 23, 32, 5, 62];
+    const smallest = Math.min(...arr);
+    document.getElementById('result').innerText = "Smallest number is: " + smallest;
+}
+</script>
+
+</body>
+</html>

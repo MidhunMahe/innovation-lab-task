@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Count Words in a String</title>
+</head>
+<body>
+
+<h1>Count Words in a String</h1>
+
+<label for="textInput">Enter a string:</label>
+<input type="text" id="textInput" value="I love JavaScript" />
+<button onclick="countWords()">Count Words</button>
+
+<p id="result"></p>
+
+<script>
+function countWords() {
+    const str = document.getElementById('textInput').value.trim();
+    if (str === '') {
+        document.getElementById('result').innerText = "No words found.";
+        return;
+    }
+    const words = str.split(/\s+/);
+    document.getElementById('result').innerText = "Number of words: " + words.length;
+}
+</script>
+
+</body>
+</html>
